@@ -1,5 +1,9 @@
 /* ==========================================================================
+<<<<<<< HEAD
    BINGE IPTV — SITE INTERACTIONS
+=======
+   BINGE IPTV — HOMEPAGE DEMO INTERACTIONS
+>>>>>>> c115b543edf18d71d563b17c277a132ab0b2f1af
    Vanilla JS · no dependencies
    ========================================================================== */
 
@@ -324,7 +328,11 @@
       closeMenu();
       openModal(
         'Request Free Trial',
+<<<<<<< HEAD
         'Trial availability and destination details are not connected in this build. Confirm the trial terms with the site owner before use.'
+=======
+        'This is a homepage design demo. The live trial request form will be connected once the client provides the destination and trial terms.'
+>>>>>>> c115b543edf18d71d563b17c277a132ab0b2f1af
       );
     });
   });
@@ -336,7 +344,11 @@
       const period = $('.period', card)?.textContent || '';
       openModal(
         `${btn.dataset.selectPlan} Plan Selected`,
+<<<<<<< HEAD
         `Selected: ${btn.dataset.selectPlan} plan ($${price} ${period}). Checkout destination is not connected in this build.`
+=======
+        `Demo selection: $${price} ${period}. Checkout is not part of this homepage demo — the live purchase flow will be connected after client sign-off.`
+>>>>>>> c115b543edf18d71d563b17c277a132ab0b2f1af
       );
     });
   });
@@ -364,7 +376,11 @@
   $$('[data-future-page]').forEach(btn => {
     btn.addEventListener('click', () => {
       closeMenu();
+<<<<<<< HEAD
       showToast(`"${btn.dataset.futurePage}" — destination to be confirmed.`);
+=======
+      showToast(`"${btn.dataset.futurePage}" is a future development item — this demo covers the homepage only.`);
+>>>>>>> c115b543edf18d71d563b17c277a132ab0b2f1af
     });
   });
 
@@ -378,7 +394,11 @@
     demoChip.addEventListener('click', () => {
       const active = document.body.classList.toggle('show-editable');
       showToast(active
+<<<<<<< HEAD
         ? 'Editable content markers shown.'
+=======
+        ? 'Editable content areas highlighted — every outlined block is ready for client copy.'
+>>>>>>> c115b543edf18d71d563b17c277a132ab0b2f1af
         : 'Editable content markers hidden.');
     });
   }

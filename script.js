@@ -181,59 +181,92 @@
   const deviceData = {
     firetv: {
       kicker: 'FIRE TV / FIRESTICK',
-      title: 'Firestick 4K & Fire TV',
-      desc: '[Client setup note for Fire TV devices.]',
-      list: ['[Compatible player / app]', '[Setup code or installation method]', '[Client note]'],
-      image: 'https://image.tmdb.org/t/p/w780/gNdLJU9TxrpGx4dkZidjys3fyy0.jpg'
+      title: 'Amazon Fire TV & Firestick',
+      desc: 'Stream Binge IPTV on Fire TV devices with a quick setup and a smooth remote-friendly experience.',
+      list: ['Works with popular IPTV player apps on Fire TV', 'Fast setup using your login or playlist details', 'Great for HD and 4K streaming on your TV'],
+      image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/FireTV_Stick_3rd_Gen.jpg/960px-FireTV_Stick_3rd_Gen.jpg',
+      alt: 'Amazon Fire TV Stick 3rd generation with Alexa Voice Remote'
     },
     android: {
       kicker: 'ANDROID TV / GOOGLE TV',
       title: 'Android TV & Google TV',
-      desc: '[Client setup note for Android TV devices.]',
-      list: ['[Compatible player / app]', '[Setup code or installation method]', '[Client note]'],
-      image: 'https://image.tmdb.org/t/p/w780/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg'
+      desc: 'Enjoy Binge IPTV on Android TV with flexible app options and a clean big-screen interface.',
+      list: ['Compatible with leading Android TV IPTV players', 'Easy sign-in and quick channel loading', 'Ideal for Smart TVs, boxes, and Google TV devices'],
+      image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Android_TV-based_Tracer_set_top_box.jpg/960px-Android_TV-based_Tracer_set_top_box.jpg',
+      alt: 'Android TV set-top box device'
     },
     smarttv: {
       kicker: 'SAMSUNG / LG SMART TV',
       title: 'Samsung & LG Smart TV',
-      desc: '[Client setup note for Samsung Tizen and LG webOS.]',
-      list: ['[Compatible player / app]', '[Store availability]', '[Client note]'],
-      image: 'https://image.tmdb.org/t/p/w780/577eXC8wFQT0eUrJcgznSiFPRmk.jpg'
+      desc: 'Enjoy Binge IPTV directly on your Smart TV with a clean, big-screen experience and easy setup.',
+      list: ['Works with popular IPTV player apps available on Smart TVs', 'Simple login with your subscription details', 'Great for living-room 4K viewing'],
+      image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/SamsungSmartTV.JPG/960px-SamsungSmartTV.JPG',
+      alt: 'Samsung Smart TV'
+    },
+    appletv: {
+      kicker: 'APPLE TV / tvOS',
+      title: 'Apple TV',
+      desc: 'Watch Binge IPTV on Apple TV with a premium, responsive experience built for the big screen.',
+      list: ['Supports popular IPTV player apps on tvOS', 'Smooth navigation with the Apple TV remote', 'Beautiful playback for movies, series, and live TV'],
+      image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Apple_TV_4K_and_Siri_Remote.jpg/960px-Apple_TV_4K_and_Siri_Remote.jpg',
+      alt: 'Apple TV 4K box and Siri Remote'
     },
     mobile: {
       kicker: 'ANDROID & iOS',
       title: 'Mobile & Tablet',
-      desc: '[Client setup note for phones and tablets.]',
-      list: ['[Compatible player / app]', '[Supported operating systems]', '[Client note]'],
-      image: 'https://image.tmdb.org/t/p/w780/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg'
+      desc: 'Take Binge IPTV with you on phones and tablets for entertainment wherever you are.',
+      list: ['Works with trusted mobile IPTV player apps', 'Easy access on Android and iOS devices', 'Perfect for watching on the go'],
+      image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Samsung_Ecosystem_%28phone%2Ctablet%2Cwatch%29.jpg/960px-Samsung_Ecosystem_%28phone%2Ctablet%2Cwatch%29.jpg',
+      alt: 'Smartphone and tablet devices'
     },
     boxes: {
       kicker: 'MAG / FORMULER',
       title: 'MAG Box & Formuler',
-      desc: '[Client setup note for dedicated IPTV boxes.]',
-      list: ['[Compatible portal / app]', '[Portal URL or MAC activation]', '[Client note]'],
-      image: 'https://image.tmdb.org/t/p/w780/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg'
+      desc: 'Use Binge IPTV on dedicated IPTV boxes for a stable, TV-first setup.',
+      list: ['Supports portal and app-based setups', 'Reliable option for dedicated streaming devices', 'Simple configuration with provider details'],
+      image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Lenovo_A30_Internet_TV_Set_Top_Box_-_Front_with_Remote_%286639767915%29.jpg/960px-Lenovo_A30_Internet_TV_Set_Top_Box_-_Front_with_Remote_%286639767915%29.jpg',
+      alt: 'IPTV set-top box with remote control'
     }
   };
 
   const deviceConsole = $('.device-console');
+  function selectDevice(key, sourceEl) {
+    const data = deviceData[key];
+    if (!data || !deviceConsole) return;
+    $$('.device-tab').forEach(t => {
+      const active = t.dataset.device === key;
+      t.classList.toggle('is-active', active);
+      t.setAttribute('aria-selected', String(active));
+    });
+    $$('.device-card[data-device]').forEach(c => {
+      const active = c.dataset.device === key;
+      c.classList.toggle('is-active', active);
+      c.setAttribute('aria-pressed', String(active));
+    });
+    deviceConsole.dataset.device = key;
+    const kicker = $('#device-kicker');
+    const title = $('#device-title');
+    const desc = $('#device-desc');
+    const list = $('#device-list');
+    const screenImg = $('#device-screen img');
+    if (kicker) kicker.textContent = data.kicker;
+    if (title) title.textContent = data.title;
+    if (desc) desc.textContent = data.desc;
+    if (list) list.innerHTML = data.list.map(item => `<li>${item}</li>`).join('');
+    if (screenImg) {
+      screenImg.src = data.image;
+      screenImg.alt = data.alt;
+    }
+  }
+
   $$('.device-tab').forEach(tab => {
-    tab.addEventListener('click', () => {
-      const key = tab.dataset.device;
-      const data = deviceData[key];
-      if (!data) return;
-      $$('.device-tab').forEach(t => {
-        const active = t === tab;
-        t.classList.toggle('is-active', active);
-        t.setAttribute('aria-selected', String(active));
-      });
-      deviceConsole.dataset.device = key;
-      $('#device-kicker').textContent = data.kicker;
-      $('#device-title').textContent = data.title;
-      $('#device-desc').textContent = data.desc;
-      $('#device-list').innerHTML = data.list.map(item => `<li>${item}</li>`).join('');
-      const screenImg = $('#device-screen img');
-      if (screenImg) screenImg.src = data.image;
+    tab.addEventListener('click', () => selectDevice(tab.dataset.device, tab));
+  });
+  $$('.device-card[data-device]').forEach(card => {
+    card.addEventListener('click', () => {
+      selectDevice(card.dataset.device, card);
+      const panel = $('.device-console');
+      if (panel && window.innerWidth < 980) panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     });
   });
 

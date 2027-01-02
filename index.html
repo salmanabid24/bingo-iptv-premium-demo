@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Binge IPTV — Live TV, Movies & Series</title>
+  <meta name="description" content="[CLIENT SEO META DESCRIPTION — replace with approved copy before launch]">
+  <meta name="theme-color" content="#050706">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 52'%3E%3Crect width='48' height='52' rx='10' fill='%23050706'/%3E%3Cpath d='M8 8h12v36H8zM20 8h17l-5 8H20zM20 22h18l-5 8H20zM8 40h16l-5 5H8z' fill='%23FFD84A'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============================================================
+       DEMO TOAST (used for future-page items — no fake links)
+  ============================================================ -->
+  <div class="toast" id="demo-toast" role="status" aria-live="polite" hidden>
+    <span class="toast-dot" aria-hidden="true"></span>
+    <span id="demo-toast-text"></span>
+  </div>
+
+  <!-- ============================================================
+       1. PREMIUM HEADER & NAVIGATION
+  ============================================================ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <!-- Refined Binge IPTV identity: original angular yellow "B" mark + BINGE / IPTV wordmark -->
+      <a class="brand" href="#top" aria-label="Binge IPTV — Home">
+        <svg class="brand-mark" viewBox="0 0 48 52" fill="none" aria-hidden="true" role="img">
+          <defs>
+            <linearGradient id="bm-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#FFD84A"/>
+              <stop offset="100%" stop-color="#E6B800"/>
+            </linearGradient>
+          </defs>
+          <rect x="4" y="4" width="12" height="44" rx="2.5" fill="url(#bm-gold)"/>
+          <path d="M16 4H36.5C38.2 4 39.1 6 38 7.3L33.2 13H16V4Z" fill="url(#bm-gold)"/>
+          <path d="M16 21H37.5C39.2 21 40.1 23 39 24.3L34.2 30H16V21Z" fill="url(#bm-gold)"/>
+          <path d="M4 39H24.5L19.2 45.5C18.7 46.1 18 46.5 17.2 46.5H6.5C5.1 46.5 4 45.4 4 44V39Z" fill="url(#bm-gold)"/>
+          <path d="M41 3L13 33H5.5L35 3H41Z" fill="url(#bm-gold)" opacity="0.95"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">BINGE</span>
+          <span class="brand-sub">IPTV</span>
+        </span>
+      </a>
+
+      <button class="demo-chip" type="button" data-demo-note="Toggle editable content markers." title="Toggle editable content markers">
+        <span class="demo-chip-dot" aria-hidden="true"></span> EDIT MODE
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link is-active" href="#top">Home</a></li>
+          <li><a class="nav-link" href="#catalogue">Catalogue</a></li>
+          <li><a class="nav-link" href="#shows">TV Shows</a></li>
+          <li><a class="nav-link" href="#features">Features</a></li>
+          <li><a class="nav-link" href="#devices">Devices</a></li>
+          <li><a class="nav-link" href="#apps">Apps</a></li>
+          <li><a class="nav-link" href="#plans">Plans</a></li>
+          <li><a class="nav-link" href="usa-iptv.html">USA IPTV</a></li>
+          <li><a class="nav-link" href="canada-iptv.html">Canada IPTV</a></li>
+          <li><a class="nav-link" href="europe-iptv.html">Europe IPTV</a></li>
+          <li><a class="nav-link" href="#faq">FAQ</a></li>
+        </ul>
+        <div class="nav-mobile-actions">
+          <button class="btn btn-primary btn-block" type="button" data-open-trial>Request Free Trial</button>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-outline btn-sm header-trial" type="button" data-open-trial>Request Free Trial</button>
+        <button class="btn btn-primary btn-sm header-plan" type="button" data-scroll-to="#plans">View Plans</button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <span id="top" class="anchor-top" aria-hidden="true"></span>
+
+    <!-- ============================================================
+         2. CINEMATIC HERO
+    ============================================================ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <!-- CLIENT CONTENT: Hero eyebrow, headline and intro -->
+          <div class="eyebrow" data-editable="Hero eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span>BINGE IPTV 3.0</span>
+            <span class="eyebrow-sep" aria-hidden="true">/</span>
+            <span class="eyebrow-muted">[Client tagline]</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-title" data-editable="Hero headline">
+            Every screen.<br>
+            <span class="title-accent">Every story.</span>
+          </h1>
+
+          <p class="hero-lead" data-editable="Hero description">
+            [Client description — one concise sentence about the Binge IPTV experience.]
+          </p>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-lg" type="button" data-open-trial>Request Free Trial</button>
+            <button class="btn btn-ghost btn-lg" type="button" data-scroll-to="#catalogue">Explore Catalogue <span aria-hidden="true">↘</span></button>
+          </div>
+
+          <!-- Fact strip sourced from the original Binge IPTV homepage; editable -->
+          <dl class="hero-stats" data-editable="Hero key figures">
+            <div class="hero-stat">
+              <dt>4K Channels</dt>
+              <dd>44,000<span>+</span></dd>
+            </div>
+            <div class="hero-stat">
+              <dt>Movies &amp; Series</dt>
+              <dd>210K<span>+</span></dd>
+            </div>
+            <div class="hero-stat">
+              <dt>PPV Events</dt>
+              <dd>2,900<span>+</span></dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Featured cinematic composition -->
+        <div class="hero-stage" aria-label="Featured cinematic title">
+          <div class="stage-card stage-main">
+            <img
+              src="https://image.tmdb.org/t/p/w1280/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg"
+              srcset="https://image.tmdb.org/t/p/w780/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg 780w, https://image.tmdb.org/t/p/w1280/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg 1280w"
+              sizes="(max-width: 900px) 92vw, 48vw"
+              alt="Cinematic still from Dune: Part Two"
+              fetchpriority="high" decoding="async">
+            <div class="stage-scrim" aria-hidden="true"></div>
+            <div class="stage-top">
+              <span class="stage-badge"><span class="live-dot" aria-hidden="true"></span> FEATURED IN 4K</span>
+              <span class="stage-index">01 / 04</span>
+            </div>
+            <div class="stage-caption">
+              <span class="stage-kicker">SAMPLE ARTWORK</span>
+              <strong>Dune: Part Two</strong>
+              <span class="stage-meta">4K UHD · On Demand</span>
+            </div>
+          </div>
+
+
+          <div class="stage-rail" aria-hidden="true">
+            <span>SCROLL TO DISCOVER</span>
+            <span class="rail-line"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         3. MOVIE & TV SHOW POSTER SHOWCASE
+    ============================================================ -->
+    <section class="section showcase" id="catalogue" aria-labelledby="catalogue-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <!-- CLIENT CONTENT: Section label + heading + description -->
+            <div class="eyebrow" data-editable="Catalogue section label">
+              <span class="eyebrow-line" aria-hidden="true"></span><span>01 / THE CATALOGUE</span>
+            </div>
+            <h2 class="section-title" id="catalogue-title" data-editable="Catalogue heading">A library worth staying in for.</h2>
+            <p class="section-sub" data-editable="Catalogue description">[Client description — brief catalogue introduction.]</p>
+          </div>
+          <div class="showcase-controls">
+            <div class="filter-tabs" role="tablist" aria-label="Filter catalogue">
+              <button class="filter-tab is-active" type="button" role="tab" aria-selected="true" data-filter="all">All</button>
+              <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="movie">Movies</button>
+              <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="tv">TV Shows</button>
+            </div>
+            <div class="rail-nav">
+              <button class="rail-btn" type="button" data-rail="prev" aria-label="Scroll posters left">←</button>
+              <button class="rail-btn" type="button" data-rail="next" aria-label="Scroll posters right">→</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- CLIENT CONTENT: Replace sample artwork and titles with licensed catalogue selections -->
+        <div class="poster-rail" id="poster-rail" tabindex="0" aria-label="Scrollable poster showcase">
+          <article class="poster-card" data-type="movie">
+            <div class="poster-frame"><img src="https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg" srcset="https://image.tmdb.org/t/p/w342/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg 342w, https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg 500w" sizes="(max-width: 600px) 48vw, 200px" alt="Dune: Part Two poster" loading="lazy" decoding="async"></div>
+            <div class="poster-info"><span class="poster-num">01</span><div><strong>Dune: Part Two</strong><span>Movie · 4K</span></div></div>
+          </article>
+          <article class="poster-card" data-type="tv">
+            <div class="poster-frame"><img src="https://image.tmdb.org/t/p/w500/dmo6TYuuJgaYinXBPjrgG9mB5od.jpg" srcset="https://image.tmdb.org/t/p/w342/dmo6TYuuJgaYinXBPjrgG9mB5od.jpg 342w, https://image.tmdb.org/t/p/w500/dmo6TYuuJgaYinXBPjrgG9mB5od.jpg 500w" sizes="(max-width: 600px) 48vw, 200px" alt="The Last of Us poster" loading="lazy" decoding="async"></div>
+            <div class="poster-info"><span class="poster-num">02</span><div><strong>The Last of Us</strong><span>Series · 4K</span></div></div>
+          </article>
+          <article class="poster-card" data-type="movie">
+            <div class="poster-frame"><img src="https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg" srcset="https://image.tmdb.org/t/p/w342/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg 342w, https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg 500w" sizes="(max-width: 600px) 48vw, 200px" alt="Oppenheimer poster" loading="lazy" decoding="async"></div>
+            <div class="poster-info"><span class="poster-num">03</span><div><strong>Oppenheimer</strong><span>Movie · 4K</span></div></div>
+          </article>
+          <article class="poster-card" data-type="tv">
+            <div class="poster-frame"><img src="https://image.tmdb.org/t/p/w500/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg" srcset="https://image.tmdb.org/t/p/w342/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg 342w, https://image.tmdb.org/t/p/w500/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg 500w" sizes="(max-width: 600px) 48vw, 200px" alt="House of the Dragon poster" loading="lazy" decoding="async"></div>
+            <div class="poster-info"><span class="poster-num">04</span><div><strong>House of the Dragon</strong><span>Series · 4K</span></div></div>
+          </article>
+          <article class="poster-card" data-type="movie">
+            <div class="poster-frame"><img src="https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg" srcset="https://image.tmdb.org/t/p/w342/74xTEgt7R36Fpooo50r9T25onhq.jpg 342w, https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg 500w" sizes="(max-width: 600px) 48vw, 200px" alt="The Batman poster" loading="lazy" decoding="async"></div>
+            <div class="poster-info"><span class="poster-num">05</span><div><strong>The Batman</strong><span>Movie · 4K</span></div></div>
+          </article>
+          <article class="poster-card" data-type="tv">
+            <div class="poster-frame"><img src="https://image.tmdb.org/t/p/w500/9PFonBhy4cQy7Jz20NpMygczOkv.jpg" srcset="https://image.tmdb.org/t/p/w342/9PFonBhy4cQy7Jz20NpMygczOkv.jpg 342w, https://image.tmdb.org/t/p/w500/9PFonBhy4cQy7Jz20NpMygczOkv.jpg 500w" sizes="(max-width: 600px) 48vw, 200px" alt="Wednesday poster" loading="lazy" decoding="async"></div>
+            <div class="poster-info"><span class="poster-num">06</span><div><strong>Wednesday</strong><span>Series · 4K</span></div></div>
+          </article>
+          <article class="poster-card" data-type="movie">
+            <div class="poster-frame"><img src="https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg" srcset="https://image.tmdb.org/t/p/w342/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg 342w, https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg 500w" sizes="(max-width: 600px) 48vw, 200px" alt="Interstellar poster" loading="lazy" decoding="async"></div>
+            <div class="poster-info"><span class="poster-num">07</span><div><strong>Interstellar</strong><span>Movie · 4K</span></div></div>
+          </article>
+          <article class="poster-card" data-type="tv">
+            <div class="poster-frame"><img src="https://image.tmdb.org/t/p/w500/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg" srcset="https://image.tmdb.org/t/p/w342/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg 342w, https://image.tmdb.org/t/p/w500/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg 500w" sizes="(max-width: 600px) 48vw, 200px" alt="Severance poster" loading="lazy" decoding="async"></div>
+            <div class="poster-info"><span class="poster-num">08</span><div><strong>Severance</strong><span>Series · 4K</span></div></div>
+          </article>
+          <article class="poster-card" data-type="movie">
+            <div class="poster-frame"><img src="https://image.tmdb.org/t/p/w500/r9V3nmyaSW0GdGK6snK9KgnXZbn.jpg" srcset="https://image.tmdb.org/t/p/w342/r9V3nmyaSW0GdGK6snK9KgnXZbn.jpg 342w, https://image.tmdb.org/t/p/w500/r9V3nmyaSW0GdGK6snK9KgnXZbn.jpg 500w" sizes="(max-width: 600px) 48vw, 200px" alt="Blade Runner 2049 poster" loading="lazy" decoding="async"></div>
+            <div class="poster-info"><span class="poster-num">09</span><div><strong>Blade Runner 2049</strong><span>Movie · 4K</span></div></div>
+          </article>
+          <article class="poster-card" data-type="tv">
+            <div class="poster-frame"><img src="https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg" srcset="https://image.tmdb.org/t/p/w342/c15BtJxCXMrISLVmysdsnZUPQft.jpg 342w, https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg 500w" sizes="(max-width: 600px) 48vw, 200px" alt="Fallout poster" loading="lazy" decoding="async"></div>
+            <div class="poster-info"><span class="poster-num">10</span><div><strong>Fallout</strong><span>Series · 4K</span></div></div>
+          </article>
+        </div>
+        <p class="artwork-note">Sample artwork shown for layout demonstration. Final catalogue imagery supplied by client.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         4. TRENDING MOVIES
+    ============================================================ -->
+    <section class="section trending" id="trending" aria-labelledby="trending-title">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <div class="eyebrow" data-editable="Trending section label"><span class="eyebrow-line" aria-hidden="true"></span><span>02 / TRENDING MOVIES</span></div>
+            <h2 class="section-title" id="trending-title" data-editable="Trending Movies heading">Trending Movies</h2>
+          </div>
+          <p class="section-sub section-sub-right" data-editable="Trending Movies description">[Client description — short editorial introduction.]</p>
+        </div>
+
+        <div class="trending-layout">
+          <article class="spotlight" data-editable="Featured trending movie">
+            <div class="spotlight-media">
+              <img src="https://image.tmdb.org/t/p/w1280/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg" srcset="https://image.tmdb.org/t/p/w780/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg 780w, https://image.tmdb.org/t/p/w1280/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg 1280w" sizes="(max-width: 900px) 100vw, 55vw" alt="Cinematic still from The Batman" loading="lazy" decoding="async">
+              <div class="spotlight-scrim" aria-hidden="true"></div>
+              <span class="spotlight-tag">SPOTLIGHT · 4K</span>
+              <div class="spotlight-body">
+                <span class="spotlight-kicker">SAMPLE TITLE</span>
+                <h3>The Batman</h3>
+                <p>[Client title description — 1 sentence.]</p>
+                <button class="text-link" type="button" data-open-trial>Test it on your screen <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </article>
+
+          <div class="trending-grid" data-editable="Trending movie titles">
+            <article class="mini-poster">
+              <img src="https://image.tmdb.org/t/p/w500/n0YuM4f5lvGAP6MAW2kBIzugXnc.jpg" alt="Top Gun: Maverick poster" loading="lazy" decoding="async">
+              <div class="mini-overlay"><span>02</span><strong>Top Gun: Maverick</strong></div>
+            </article>
+            <article class="mini-poster">
+              <img src="https://image.tmdb.org/t/p/w500/vZloFAK7NmvMGKE7VkF5UHaz0I.jpg" alt="John Wick: Chapter 4 poster" loading="lazy" decoding="async">
+              <div class="mini-overlay"><span>03</span><strong>John Wick: Chapter 4</strong></div>
+            </article>
+            <article class="mini-poster">
+              <img src="https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg" alt="The Dark Knight poster" loading="lazy" decoding="async">
+              <div class="mini-overlay"><span>04</span><strong>The Dark Knight</strong></div>
+            </article>
+            <article class="mini-poster">
+              <img src="https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg" alt="Oppenheimer poster" loading="lazy" decoding="async">
+              <div class="mini-overlay"><span>05</span><strong>Oppenheimer</strong></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         5. POPULAR TV SHOWS
+    ============================================================ -->
+    <section class="section shows" id="shows" aria-labelledby="shows-title">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <div class="eyebrow" data-editable="TV Shows section label"><span class="eyebrow-line" aria-hidden="true"></span><span>03 / POPULAR TV SHOWS</span></div>
+            <h2 class="section-title" id="shows-title" data-editable="Popular TV Shows heading">Popular TV Shows</h2>
+          </div>
+          <p class="section-sub section-sub-right" data-editable="Popular TV Shows description">[Client description — short editorial introduction.]</p>
+        </div>
+
+        <div class="shows-feature" data-editable="Featured TV series">
+          <div class="shows-feature-media">
+            <img src="https://image.tmdb.org/t/p/w1280/lY2DhbA7Hy44fAKddr06UrXWWaQ.jpg" srcset="https://image.tmdb.org/t/p/w780/lY2DhbA7Hy44fAKddr06UrXWWaQ.jpg 780w, https://image.tmdb.org/t/p/w1280/lY2DhbA7Hy44fAKddr06UrXWWaQ.jpg 1280w" sizes="(max-width: 900px) 100vw, 58vw" alt="Cinematic still from The Last of Us" loading="lazy" decoding="async">
+          </div>
+          <div class="shows-feature-copy">
+            <span class="stage-kicker">SERIES SPOTLIGHT</span>
+            <h3>The Last of Us</h3>
+            <p>[Client series description — 1–2 sentences.]</p>
+            <div class="shows-feature-meta"><span>SAMPLE TITLE</span><span>4K UHD</span><span>ON DEMAND</span></div>
+          </div>
+        </div>
+
+        <ol class="shows-rank" data-editable="Popular TV show titles">
+          <li class="rank-item">
+            <span class="rank-num">01</span>
+            <img src="https://image.tmdb.org/t/p/w342/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg" alt="House of the Dragon poster" loading="lazy" decoding="async">
+            <div class="rank-copy"><strong>House of the Dragon</strong><span>[Client short note]</span></div>
+            <span class="rank-tag">SERIES</span>
+          </li>
+          <li class="rank-item">
+            <span class="rank-num">02</span>
+            <img src="https://image.tmdb.org/t/p/w342/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg" alt="Stranger Things poster" loading="lazy" decoding="async">
+            <div class="rank-copy"><strong>Stranger Things</strong><span>[Client short note]</span></div>
+            <span class="rank-tag">SERIES</span>
+          </li>
+          <li class="rank-item">
+            <span class="rank-num">03</span>
+            <img src="https://image.tmdb.org/t/p/w342/9PFonBhy4cQy7Jz20NpMygczOkv.jpg" alt="Wednesday poster" loading="lazy" decoding="async">
+            <div class="rank-copy"><strong>Wednesday</strong><span>[Client short note]</span></div>
+            <span class="rank-tag">SERIES</span>
+          </li>
+          <li class="rank-item">
+            <span class="rank-num">04</span>
+            <img src="https://image.tmdb.org/t/p/w342/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg" alt="Severance poster" loading="lazy" decoding="async">
+            <div class="rank-copy"><strong>Severance</strong><span>[Client short note]</span></div>
+            <span class="rank-tag">SERIES</span>
+          </li>
+          <li class="rank-item">
+            <span class="rank-num">05</span>
+            <img src="https://image.tmdb.org/t/p/w342/c15BtJxCXMrISLVmysdsnZUPQft.jpg" alt="Fallout poster" loading="lazy" decoding="async">
+            <div class="rank-copy"><strong>Fallout</strong><span>[Client short note]</span></div>
+            <span class="rank-tag">SERIES</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         6. STREAMING FEATURES
+    ============================================================ -->
+    <section class="section features" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow" data-editable="Features section label"><span class="eyebrow-line" aria-hidden="true"></span><span>04 / THE ENGINE</span></div>
+            <h2 class="section-title" id="features-title" data-editable="Streaming Features heading">Built for the long haul.</h2>
+            <p class="section-sub" data-editable="Streaming Features description">[Client description — short feature overview.]</p>
+          </div>
+        </div>
+
+        <!-- Feature labels reflect the original site; descriptions are editable placeholders -->
+        <div class="feature-bento" data-editable="Feature items">
+          <article class="feature-card feature-card-wide">
+            <div class="feature-top"><span class="feature-num">01</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></div>
+            <h3>7× Server Infrastructure</h3>
+            <p>[Client feature copy — concise.]</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-top"><span class="feature-num">02</span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div>
+            <h3>4K &amp; FHD Streaming</h3>
+            <p>[Client feature copy — concise.]</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-top"><span class="feature-num">03</span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M7 13h4M7 17h7"/></svg></div>
+            <h3>EPG &amp; Catch-Up</h3>
+            <p>[Client feature copy — concise.]</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-top"><span class="feature-num">04</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.5 9.5 8 11 4.5-1.5 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <h3>Built-in VPN Protection</h3>
+            <p>[Client feature copy — concise.]</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-top"><span class="feature-num">05</span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="13" height="10" rx="1.5"/><rect x="16" y="8" width="6" height="11" rx="1.5"/><path d="M7 18h7"/></svg></div>
+            <h3>All Your Devices</h3>
+            <p>[Client feature copy — concise.]</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-top"><span class="feature-num">06</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13a8 8 0 0 1 16 0"/><rect x="2" y="13" width="4" height="6" rx="1"/><rect x="18" y="13" width="4" height="6" rx="1"/><path d="M18 19a3 3 0 0 1-3 3h-2"/></svg></div>
+            <h3>24/7 Customer Support</h3>
+            <p>[Client feature copy — concise.]</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         7. SUPPORTED DEVICES
+    ============================================================ -->
+    <section class="section devices" id="devices" aria-labelledby="devices-title">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <div class="eyebrow" data-editable="Devices section label"><span class="eyebrow-line" aria-hidden="true"></span><span>05 / SUPPORTED DEVICES</span></div>
+            <h2 class="section-title" id="devices-title" data-editable="Supported Devices heading">Watch on the screen you already own.</h2>
+          </div>
+          <p class="section-sub section-sub-right" data-editable="Supported Devices description">Binge IPTV works smoothly across the most popular streaming devices. Pick your device and start watching in minutes.</p>
+        </div>
+
+        <!-- Device cards with actual pictures and names -->
+        <div class="device-cards" aria-label="Supported devices">
+          <button class="device-card" type="button" data-device="firetv" aria-pressed="false">
+            <div class="device-card-media device-card-media-contain">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/FireTV_Stick_3rd_Gen.jpg/960px-FireTV_Stick_3rd_Gen.jpg" alt="Amazon Fire TV Stick 3rd generation with Alexa Voice Remote" loading="lazy" decoding="async">
+            </div>
+            <div class="device-card-body">
+              <span class="device-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2c3 3 6 6.5 6 10a6 6 0 1 1-12 0c0-3.5 3-7 6-10Z"/><path d="M9 14c0 1.7 1.3 3 3 3"/></svg></span>
+              <strong>Fire TV</strong>
+              <span>Fire TV Stick &amp; Remote</span>
+            </div>
+          </button>
+          <button class="device-card" type="button" data-device="android" aria-pressed="false">
+            <div class="device-card-media device-card-media-contain">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Android_TV-based_Tracer_set_top_box.jpg/960px-Android_TV-based_Tracer_set_top_box.jpg" alt="Android TV set-top box device" loading="lazy" decoding="async">
+            </div>
+            <div class="device-card-body">
+              <span class="device-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7Z"/><path d="m8 3 2 4M16 3l-2 4"/></svg></span>
+              <strong>Android TV</strong>
+              <span>Android TV Device</span>
+            </div>
+          </button>
+          <button class="device-card is-active" type="button" data-device="smarttv" aria-pressed="true">
+            <div class="device-card-media">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/SamsungSmartTV.JPG/960px-SamsungSmartTV.JPG" alt="Samsung Smart TV" loading="lazy" decoding="async">
+            </div>
+            <div class="device-card-body">
+              <span class="device-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 20h8"/></svg></span>
+              <strong>Smart TV</strong>
+              <span>Samsung &amp; LG Smart TV</span>
+            </div>
+          </button>
+          <button class="device-card" type="button" data-device="appletv" aria-pressed="false">
+            <div class="device-card-media device-card-media-contain">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Apple_TV_4K_and_Siri_Remote.jpg/960px-Apple_TV_4K_and_Siri_Remote.jpg" alt="Apple TV 4K box and Siri Remote" loading="lazy" decoding="async">
+            </div>
+            <div class="device-card-body">
+              <span class="device-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16.5 2c-.9.1-2 .7-2.6 1.5-.6.7-1.1 1.8-.9 2.9 1 .1 2.1-.5 2.8-1.4.7-.8 1.1-1.9.7-3Z"/><path d="M20 17.2c-.6 1.3-.9 1.9-1.7 3-1.1 1.7-2.6 3.8-4.5 3.8-1.7 0-2.1-1.1-4.3-1.1-2.2 0-2.7 1.1-4.3 1.1-1.9 0-3.4-1.9-4.5-3.6C-1 15.6-.5 9.7 2.9 6.8c1.4-1.2 3.2-1.9 5-1.9 1.9 0 3.1 1 4.6 1 1.5 0 2.4-1 4.6-1 1.6 0 3.4.9 4.8 2.4-4.2 2.3-3.5 8.3.1 9.9Z"/></svg></span>
+              <strong>Apple TV</strong>
+              <span>Apple TV Box &amp; Remote</span>
+            </div>
+          </button>
+          <button class="device-card" type="button" data-device="mobile" aria-pressed="false">
+            <div class="device-card-media">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Samsung_Ecosystem_%28phone%2Ctablet%2Cwatch%29.jpg/960px-Samsung_Ecosystem_%28phone%2Ctablet%2Cwatch%29.jpg" alt="Smartphone and tablet devices" loading="lazy" decoding="async">
+            </div>
+            <div class="device-card-body">
+              <span class="device-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10 17h4"/></svg></span>
+              <strong>Mobile &amp; Tablet</strong>
+              <span>Smartphone &amp; Tablet</span>
+            </div>
+          </button>
+          <button class="device-card" type="button" data-device="boxes" aria-pressed="false">
+            <div class="device-card-media device-card-media-contain">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Lenovo_A30_Internet_TV_Set_Top_Box_-_Front_with_Remote_%286639767915%29.jpg/960px-Lenovo_A30_Internet_TV_Set_Top_Box_-_Front_with_Remote_%286639767915%29.jpg" alt="Set-top box with remote control" loading="lazy" decoding="async">
+            </div>
+            <div class="device-card-body">
+              <span class="device-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="10" rx="2"/><path d="M7 20h10M8 12h.01M12 12h.01"/></svg></span>
+              <strong>MAG &amp; Formuler</strong>
+              <span>Set-top Boxes &amp; Remotes</span>
+            </div>
+          </button>
+        </div>
+
+        <div class="device-console" data-editable="Device compatibility details">
+          <div class="device-tabs" role="tablist" aria-label="Choose a device">
+            <button class="device-tab" type="button" role="tab" aria-selected="false" data-device="firetv">Fire TV</button>
+            <button class="device-tab" type="button" role="tab" aria-selected="false" data-device="android">Android TV</button>
+            <button class="device-tab is-active" type="button" role="tab" aria-selected="true" data-device="smarttv">Smart TV</button>
+            <button class="device-tab" type="button" role="tab" aria-selected="false" data-device="appletv">Apple TV</button>
+            <button class="device-tab" type="button" role="tab" aria-selected="false" data-device="mobile">Mobile &amp; Tablet</button>
+            <button class="device-tab" type="button" role="tab" aria-selected="false" data-device="boxes">MAG &amp; Formuler</button>
+          </div>
+
+          <div class="device-panel">
+            <div class="device-copy">
+              <span class="device-kicker" id="device-kicker">SAMSUNG / LG SMART TV</span>
+              <h3 id="device-title">Samsung &amp; LG Smart TV</h3>
+              <p id="device-desc">Enjoy Binge IPTV directly on your Smart TV with a clean, big-screen experience and easy setup.</p>
+              <ul class="device-list" id="device-list">
+                <li>Works with popular IPTV player apps available on Smart TVs</li>
+                <li>Simple login with your subscription details</li>
+                <li>Great for living-room 4K viewing</li>
+              </ul>
+              <button class="text-link" type="button" data-open-trial>Get trial access <span aria-hidden="true">→</span></button>
+            </div>
+            <div class="device-visual" aria-hidden="true">
+              <div class="device-screen" id="device-screen">
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/SamsungSmartTV.JPG/960px-SamsungSmartTV.JPG" alt="Samsung Smart TV" loading="lazy" decoding="async">
+                <span class="device-screen-label">BINGE IPTV • 4K</span>
+              </div>
+              <div class="device-stand"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         7B. APPS COMPATIBILITY
+    ============================================================ -->
+    <section class="section apps" id="apps" aria-labelledby="apps-title">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <div class="eyebrow eyebrow-center" data-editable="Apps section label"><span class="eyebrow-line" aria-hidden="true"></span><span>06 / APPS COMPATIBILITY</span><span class="eyebrow-line" aria-hidden="true"></span></div>
+          <h2 class="section-title" id="apps-title" data-editable="Apps compatibility heading">Our Service Works With All Apps</h2>
+          <p class="section-sub section-sub-center" data-editable="Apps compatibility description">Use Binge IPTV with the most popular IPTV player apps. Pick the app you love and enjoy a smooth, familiar viewing experience.</p>
+        </div>
+
+        <div class="apps-grid" aria-label="Supported apps">
+          <article class="app-card">
+            <div class="app-logo" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none"><rect width="64" height="64" rx="18" fill="#1F6FEB"/><path d="M18 22h28v4H18zM18 30h18v4H18zM18 38h12v4H18z" fill="#fff"/><circle cx="44" cy="40" r="8" fill="#FFD84A"/><path d="M41 40l2 2 4-5" stroke="#1A1028" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <strong>IPTV Smarters</strong>
+            <span>Player App</span>
+          </article>
+          <article class="app-card">
+            <div class="app-logo" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none"><rect width="64" height="64" rx="18" fill="#6D28D9"/><path d="M20 20h24v24H20z" fill="#fff" fill-opacity=".18"/><path d="M24 24l16 8-16 8V24Z" fill="#fff"/><path d="M18 46h28" stroke="#FFD84A" stroke-width="2.5" stroke-linecap="round"/></svg>
+            </div>
+            <strong>TiviMate</strong>
+            <span>Player App</span>
+          </article>
+          <article class="app-card">
+            <div class="app-logo" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none"><rect width="64" height="64" rx="18" fill="#0F172A"/><circle cx="32" cy="32" r="14" stroke="#22D3EE" stroke-width="2.5"/><circle cx="32" cy="32" r="5" fill="#22D3EE"/><path d="M32 14v6M32 44v6M14 32h6M44 32h6" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round"/></svg>
+            </div>
+            <strong>XCIPTV</strong>
+            <span>Player App</span>
+          </article>
+          <article class="app-card">
+            <div class="app-logo" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none"><rect width="64" height="64" rx="18" fill="#111827"/><path d="M18 42l8-10 7 7 7-13 6 8" stroke="#F59E0B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 22h10" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><circle cx="44" cy="22" r="4" fill="#F59E0B"/></svg>
+            </div>
+            <strong>Smart IPTV</strong>
+            <span>Smart TV App</span>
+          </article>
+          <article class="app-card">
+            <div class="app-logo" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none"><rect width="64" height="64" rx="18" fill="#2563EB"/><path d="M20 22h24v16a4 4 0 0 1-4 4H24a4 4 0 0 1-4-4V22Z" fill="#fff" fill-opacity=".95"/><path d="M26 28h12M26 33h8" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/><path d="M32 16v6" stroke="#FFD84A" stroke-width="2.4" stroke-linecap="round"/></svg>
+            </div>
+            <strong>IBO Player</strong>
+            <span>Player App</span>
+          </article>
+          <article class="app-card">
+            <div class="app-logo" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none"><rect width="64" height="64" rx="18" fill="#059669"/><path d="M19 24c0-2.2 1.8-4 4-4h18c2.2 0 4 1.8 4 4v16c0 2.2-1.8 4-4 4H23c-2.2 0-4-1.8-4-4V24Z" fill="#fff" fill-opacity=".18"/><path d="M28 27l10 5-10 5V27Z" fill="#fff"/><path d="M40 21l3 3M43 21l-3 3" stroke="#A7F3D0" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <strong>GSE Smart IPTV</strong>
+            <span>Player App</span>
+          </article>
+          <article class="app-card">
+            <div class="app-logo" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none"><rect width="64" height="64" rx="18" fill="#7C3AED"/><path d="M22 20h20v24H22z" fill="#fff" fill-opacity=".16"/><path d="M27 26h10M27 32h10M27 38h6" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="41" cy="39" r="5" fill="#FFD84A"/><path d="M41 37v4l2 1" stroke="#1A1028" stroke-width="1.4" stroke-linecap="round"/></svg>
+            </div>
+            <strong>Flix IPTV</strong>
+            <span>Smart TV App</span>
+          </article>
+          <article class="app-card">
+            <div class="app-logo" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none"><rect width="64" height="64" rx="18" fill="#DC2626"/><path d="M20 20h24v24H20z" rx="6" fill="#fff" fill-opacity=".16"/><path d="M27 26l12 6-12 6V26Z" fill="#fff"/><path d="M22 44h20" stroke="#FCA5A5" stroke-width="2.2" stroke-linecap="round"/></svg>
+            </div>
+            <strong>VLC Player</strong>
+            <span>Media Player</span>
+          </article>
+        </div>
+
+        <p class="apps-note" data-editable="Apps compatibility note">App logos shown for compatibility illustration. Please confirm your preferred/supported apps with the Binge IPTV team for your device and setup.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         8. SUBSCRIPTION PLANS
+    ============================================================ -->
+    <section class="section plans" id="plans" aria-labelledby="plans-title">
+      <div class="container">
+        <div class="section-head plans-head">
+          <div>
+            <div class="eyebrow" data-editable="Plans section label"><span class="eyebrow-line" aria-hidden="true"></span><span>06 / SUBSCRIPTION PLANS</span></div>
+            <h2 class="section-title" id="plans-title" data-editable="Subscription Plans heading">Choose your access.</h2>
+            <p class="section-sub" data-editable="Subscription Plans description">[Client description — short plan overview.]</p>
+          </div>
+          <div class="device-count-picker" aria-label="Select number of devices">
+            <span class="picker-label">DEVICES</span>
+            <div class="picker-buttons" id="device-picker">
+              <button class="picker-btn is-active" type="button" data-devices="1" aria-pressed="true">1</button>
+              <button class="picker-btn" type="button" data-devices="2" aria-pressed="false">2</button>
+              <button class="picker-btn" type="button" data-devices="3" aria-pressed="false">3</button>
+              <button class="picker-btn" type="button" data-devices="4" aria-pressed="false">4</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Prices taken from the original Binge IPTV homepage; confirm with client before launch -->
+        <div class="plan-grid" data-editable="Plan names, prices and features">
+          <article class="plan-card" data-base="13.99">
+            <div class="plan-head"><span class="plan-index">01</span><span class="plan-duration">1 MONTH</span></div>
+            <div class="plan-price"><span class="currency">$</span><span class="amount" data-price>13.99</span><span class="period">/ 1 device</span></div>
+            <p class="plan-note">[Client plan summary]</p>
+            <ul class="plan-features">
+              <li>44,000+ channels · 4K &amp; FHD</li>
+              <li>210K+ movies &amp; series</li>
+              <li>EPG &amp; Catch-Up</li>
+              <li>[Client feature]</li>
+            </ul>
+            <button class="btn btn-outline btn-block" type="button" data-select-plan="1 Month">Select Plan</button>
+          </article>
+
+          <article class="plan-card is-featured" data-base="27.99">
+            <div class="plan-head"><span class="plan-index">02</span><span class="plan-duration">3 MONTHS</span></div>
+            <div class="plan-price"><span class="currency">$</span><span class="amount" data-price>27.99</span><span class="period">/ 1 device</span></div>
+            <p class="plan-note">[Client plan summary]</p>
+            <ul class="plan-features">
+              <li>44,000+ channels · 4K &amp; FHD</li>
+              <li>210K+ movies &amp; series</li>
+              <li>EPG &amp; Catch-Up</li>
+              <li>[Client feature]</li>
+            </ul>
+            <button class="btn btn-primary btn-block" type="button" data-select-plan="3 Months">Select Plan</button>
+          </article>
+
+          <article class="plan-card" data-base="39.99">
+            <div class="plan-head"><span class="plan-index">03</span><span class="plan-duration">6 MONTHS</span></div>
+            <div class="plan-price"><span class="currency">$</span><span class="amount" data-price>39.99</span><span class="period">/ 1 device</span></div>
+            <p class="plan-note">[Client plan summary]</p>
+            <ul class="plan-features">
+              <li>44,000+ channels · 4K &amp; FHD</li>
+              <li>210K+ movies &amp; series</li>
+              <li>EPG &amp; Catch-Up</li>
+              <li>[Client feature]</li>
+            </ul>
+            <button class="btn btn-outline btn-block" type="button" data-select-plan="6 Months">Select Plan</button>
+          </article>
+        </div>
+        <p class="plan-disclaimer">Demo pricing shown for layout review — final prices and device tiers to be confirmed by the client.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         9. FREE TRIAL CALL-TO-ACTION
+    ============================================================ -->
+    <section class="trial-cta" id="free-trial" aria-labelledby="trial-title">
+      <div class="container trial-inner">
+        <div class="trial-copy">
+          <div class="eyebrow" data-editable="Free Trial label"><span class="eyebrow-line" aria-hidden="true"></span><span>07 / FREE TRIAL</span></div>
+          <h2 class="trial-title" id="trial-title" data-editable="Free Trial heading">See it on your own screen.</h2>
+          <p class="trial-sub" data-editable="Free Trial description">[Client trial offer details — duration, device requirements and terms.]</p>
+        </div>
+        <div class="trial-action">
+          <button class="btn btn-primary btn-xl" type="button" data-open-trial>Request Free Trial <span aria-hidden="true">→</span></button>
+          <span class="trial-fineprint">[Client trial conditions]</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         10. FAQ SECTION
+    ============================================================ -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-grid">
+        <div class="faq-aside">
+          <div class="eyebrow" data-editable="FAQ section label"><span class="eyebrow-line" aria-hidden="true"></span><span>08 / FAQ</span></div>
+          <h2 class="section-title" id="faq-title" data-editable="FAQ heading">Common questions.</h2>
+          <p class="section-sub" data-editable="FAQ description">[Client introduction — optional.]</p>
+          <button class="text-link" type="button" data-demo-note="Contact and live chat link destinations are to be confirmed.">Still need help? [Client support link] <span aria-hidden="true">→</span></button>
+        </div>
+
+        <div class="accordion" id="faq-accordion" data-editable="FAQ questions and answers">
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              <span>[Client question 1 — e.g. supported devices]</span><span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-panel" hidden><p>[Client answer — replace with approved copy.]</p></div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              <span>[Client question 2 — e.g. how the free trial works]</span><span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-panel" hidden><p>[Client answer — replace with approved copy.]</p></div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              <span>[Client question 3 — e.g. setup and installation]</span><span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-panel" hidden><p>[Client answer — replace with approved copy.]</p></div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              <span>[Client question 4 — e.g. number of connections]</span><span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-panel" hidden><p>[Client answer — replace with approved copy.]</p></div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              <span>[Client question 5 — e.g. payment methods]</span><span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-panel" hidden><p>[Client answer — replace with approved copy.]</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         DEDICATED CLIENT SEO CONTENT AREA
+    ============================================================ -->
+    <section class="seo-zone" id="seo-content" aria-labelledby="seo-title">
+      <div class="container">
+        <div class="seo-header">
+          <span class="seo-badge">CLIENT SEO CONTENT · EDITABLE AREA</span>
+          <span class="seo-hint">Reserved for approved long-form SEO copy — not yet written</span>
+        </div>
+        <div class="seo-grid" data-editable="SEO content area">
+          <div class="seo-block">
+            <span class="seo-index">SEO / 01</span>
+            <h3 id="seo-title">[SEO Heading 1 — client to supply]</h3>
+            <p>[SEO paragraph 1 — replace with approved client content. Keep structure, headings and internal-link slots as needed.]</p>
+            <p>[SEO paragraph 2 — client to supply.]</p>
+          </div>
+          <div class="seo-block">
+            <span class="seo-index">SEO / 02</span>
+            <h3>[SEO Heading 2 — client to supply]</h3>
+            <p>[SEO paragraph — client to supply.]</p>
+            <div class="seo-links">
+              <span>[Internal link slot — e.g. IPTV USA]</span>
+              <span>[Internal link slot — e.g. IPTV Canada]</span>
+              <span>[Internal link slot — e.g. Free Trial]</span>
+            </div>
+          </div>
+        </div>
+        <p class="seo-meta-note">Meta title, meta description and structured data also reserved for client SEO sign-off.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       11. PROFESSIONAL FOOTER
+  ============================================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="Binge IPTV — Back to top">
+            <svg class="brand-mark" viewBox="0 0 44 48" fill="none" aria-hidden="true">
+              <path d="M4 3H17V45H4V3Z" fill="currentColor"/>
+              <path d="M17 3H35L29 12H17V3Z" fill="currentColor"/>
+              <path d="M17 19H36L30 28H17V19Z" fill="currentColor"/>
+              <path d="M4 36H23L17 45H4V36Z" fill="currentColor"/>
+              <path d="M39 1L11 31H4L34 1H39Z" fill="currentColor" opacity="0.92"/>
+            </svg>
+            <span class="brand-text"><span class="brand-name">BINGE</span><span class="brand-sub">IPTV</span></span>
+          </a>
+          <p data-editable="Footer brand statement">[Client footer statement — 1–2 lines.]</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>On this page</h4>
+          <ul>
+            <li><a href="#catalogue">Catalogue</a></li>
+            <li><a href="#trending">Trending Movies</a></li>
+            <li><a href="#shows">Popular TV Shows</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#devices">Supported Devices</a></li>
+            <li><a href="#apps">Apps</a></li>
+            <li><a href="#plans">Plans</a></li>
+            <li><a href="europe-iptv.html">Europe IPTV</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Regional pages</h4>
+          <ul>
+            <li><a href="usa-iptv.html">USA IPTV</a></li>
+            <li><a href="canada-iptv.html">Canada IPTV</a></li>
+            <li><a href="europe-iptv.html">Europe IPTV</a></li>
+            <li><button class="footer-future" type="button" data-future-page="Free Trial">Free Trial</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Client links</h4>
+          <ul>
+            <li><button class="footer-future" type="button" data-future-page="Guide / Installation">[Client Guide link]</button></li>
+            <li><button class="footer-future" type="button" data-future-page="Become Reseller">[Client Reseller link]</button></li>
+            <li><button class="footer-future" type="button" data-future-page="My Account">[Client Account link]</button></li>
+            <li><button class="footer-future" type="button" data-future-page="Privacy / Terms">[Client Legal links]</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Binge IPTV. [Client legal notice]</span>
+        <span class="footer-demo-tag">BINGE IPTV</span>
+        <button class="back-to-top" type="button" data-scroll-to="#top">Back to top ↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       DEMO MODAL (working buttons without fake checkout links)
+  ============================================================ -->
+  <div class="modal" id="demo-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close dialog">×</button>
+      <span class="modal-kicker">BINGE IPTV</span>
+      <h3 id="modal-title">Request Free Trial</h3>
+      <p id="modal-body">Trial availability and destination details are not connected in this build. Confirm the trial terms with the site owner before use.</p>
+      <div class="modal-actions">
+        <button class="btn btn-primary" type="button" data-close-modal>Got it</button>
+        <button class="btn btn-ghost" type="button" data-scroll-to="#plans" data-close-modal>View Plans</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
